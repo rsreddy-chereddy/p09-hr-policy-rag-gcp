@@ -1,0 +1,5 @@
+{
+  "dependencies": [".", "libs/aicommon"],
+  "graphs": {"hr_policy_rag": "./app/studio.py:graph"},
+  "env": ".env"
+}

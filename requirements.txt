@@ -1,0 +1,10 @@
+langgraph>=0.2
+langgraph-checkpoint-postgres>=2.0   # production thread memory on Cloud SQL
+langchain-openai>=0.2
+langchain-google-vertexai>=2.0
+langchain-qdrant>=0.2
+qdrant-client>=1.10
+fastapi>=0.111
+uvicorn[standard]>=0.30
+langgraph-cli[inmem]>=0.1            # `langgraph dev` for LangGraph Studio
+pytest>=8
